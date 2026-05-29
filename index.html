@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="wedding-invite">
+  <!-- Hero секция -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Данил <span class="amp">&</span> Ульяна</h1>
+      <p class="greeting">Дорогой гость!</p>
+      <p class="invite-text">
+        Мы рады сообщить Вам, что 10.07.2026 состоится самое главное торжество в нашей жизни - день нашей свадьбы!<br>
+        Приглашаем Вас разделить с нами радость этого незабываемого дня.
+      </p>
+      
+      <!-- Фото жениха и невесты в стиле поляроид -->
+      <div class="couple-photos">
+        <div class="polaroid">
+          <img src="images/groom.png" alt="Жених" class="polaroid-img">
+          <p class="polaroid-caption">жених</p>
+        </div>
+        <div class="photo-heart">❤️</div>
+        <div class="polaroid">
+          <img src="images/bride.png" alt="Невеста" class="polaroid-img">
+          <p class="polaroid-caption">невеста</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Таймер -->
+  <section class="timer-section">
+    <h2>До нашей свадьбы осталось</h2>
+    <div class="timer" id="timer">
+      <div class="timer-block">
+        <span class="timer-number" id="days">00</span>
+        <span class="timer-label">Дней</span>
+      </div>
+      <div class="timer-block">
+        <span class="timer-number" id="hours">00</span>
+        <span class="timer-label">Часов</span>
+      </div>
+      <div class="timer-block">
+        <span class="timer-number" id="minutes">00</span>
+        <span class="timer-label">Минут</span>
+      </div>
+      <div class="timer-block">
+        <span class="timer-number" id="seconds">00</span>
+        <span class="timer-label">Секунд</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Детали -->
+  <section class="details">
+    <h2 class="section-title">Детали торжества</h2>
+    
+    <div class="event-card">
+      <div class="event-icon">💍</div>
+      <div class="event-content">
+        <h3>Роспись</h3>
+        <p><strong>10 июля 2026 в 12:00</strong></p>
+        <p>Мотовилихинский отдел управления записи актов гражданского состояния</p>
+        <p>ул. Уральская 111</p>
+        <button class="map-btn" data-address="ул. Уральская 111, Пермь">
+          📍 Открыть на карте
+        </button>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <div class="event-icon">🍴</div>
+      <div class="event-content">
+        <h3>Банкет</h3>
+        <p><strong>10 июля 2026 в 15:00</strong></p>
+        <p>База "Соболь"</p>
+        <p>ул. 5-я Соболинская 1И</p>
+        <button class="map-btn" data-address="ул. 5-я Соболинская 1И, Пермь">
+          📍 Открыть на карте
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Пожелания по подаркам -->
+  <section class="gifts">
+    <h2 class="section-title">Пожелания по подаркам</h2>
+    <div class="gifts-content">
+      <p>Не беспокойтесь с выбором подарка, мы любим: <strong>деньги, машины, недвижимость</strong> 😊</p>
+      <p>Цветы прекрасны, но невеста переживает, что у нее нет столько ваз, поэтому будем рады другому знаку внимания!</p>
+    </div>
+  </section>
+
+  <!-- Дресс-код с палитрой -->
+  <section class="color-palette">
+    <h2 class="section-title">Дресс-код</h2>
+    <p>Будем благодарны, если при выборе нарядов на наше торжество вы придержитесь следующей палитры:</p>
+    <div class="colors">
+      <div class="color-circle" style="background: #FFF5E6;"></div>
+      <div class="color-circle" style="background: #FFE6F0;"></div>
+      <div class="color-circle" style="background: #E6F3FF;"></div>
+      <div class="color-circle" style="background: #FFEDE6;"></div>
+      <div class="color-circle" style="background: #E6FFE6;"></div>
+    </div>
+  </section>
+
+  <!-- ПОДТВЕРЖДЕНИЕ ЧЕРЕЗ ВК -->
+  <section class="confirmation">
+    <h2 class="section-title">Подтверждение</h2>
+    <div class="confirmation-content">
+      <p>Пожалуйста, подтвердите свое присутствие до <strong>26 июня 2026</strong> в чате ВК:</p>
+      <a href="https://vk.me/join/oh1uAqeCMtfHWlXNjfnO2YOYa_M2XLwoD9Q=" target="_blank" class="vk-button">
+        💬 Перейти в чат ВК
+      </a>
+      <p class="confirmation-note">* Нажмите на кнопку, чтобы открыть чат в ВКонтакте</p>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer>
+    <p>Ждем Вас на нашей свадьбе! ❤️</p>
+    <p class="couple-names">Данил & Ульяна</p>
+  </footer>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

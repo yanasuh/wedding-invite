@@ -1,0 +1,426 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  background: #E6F3FF;
+
+  /* Фон в сердечки */
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="%23FFB3C6" opacity="0.4" d="M20,6.5 C20,6.5 16,2 11,2 C6,2 3,6 3,11 C3,18 20,28 20,28 C20,28 37,18 37,11 C37,6 34,2 29,2 C24,2 20,6.5 20,6.5 Z"/></svg>');
+
+  background-size: 35px 35px;
+  color: #2c3e4e;
+  line-height: 1.6;
+}
+
+.wedding-invite {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(2px);
+  box-shadow: 0 0 50px rgba(0,0,0,0.05);
+}
+
+section {
+  padding: 60px 40px;
+  border-bottom: 1px solid #D6E9F8;
+}
+
+/* HERO */
+
+.hero {
+  text-align: center;
+  background: linear-gradient(
+    135deg,
+    rgba(230,243,255,0.3),
+    rgba(255,255,255,0.5)
+  );
+  padding-top: 80px;
+}
+
+h1 {
+  font-size: 4rem;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: normal;
+  color: #2c5a7a;
+  margin-bottom: 20px;
+}
+
+.amp {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: #8BB8D6;
+  font-size: 3rem;
+}
+
+.greeting {
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+  color: #6B9ABF;
+  margin-bottom: 20px;
+}
+
+.invite-text {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 50px;
+  color: #4a6f8a;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+/* ФОТО */
+
+.couple-photos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.polaroid {
+  background: white;
+  padding: 12px 12px 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transform: rotate(-1deg);
+  transition: transform 0.3s;
+  width: 200px;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.polaroid:nth-child(3) {
+  transform: rotate(2deg);
+}
+
+.polaroid-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+}
+
+.polaroid-caption {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #5a7f9a;
+  letter-spacing: 2px;
+  text-transform: lowercase;
+  font-style: italic;
+}
+
+.photo-heart {
+  font-size: 2rem;
+  color: #ffb3c6;
+}
+
+/* ТАЙМЕР */
+
+.timer-section {
+  background: #F0F7FF;
+  text-align: center;
+}
+
+.timer-section h2 {
+  font-size: 1.8rem;
+  font-weight: 300;
+  margin-bottom: 40px;
+  color: #2c5a7a;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.timer-block {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  min-width: 90px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.timer-number {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #6B9ABF;
+  display: block;
+  font-family: 'Georgia', serif;
+}
+
+.timer-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #8ba3c7;
+}
+
+/* ЗАГОЛОВКИ */
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 300;
+  color: #2c5a7a;
+  margin-bottom: 40px;
+  font-family: 'Georgia', serif;
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 2px;
+  background: #B8D9F0;
+  margin: 15px auto 0;
+}
+
+/* КАРТОЧКИ */
+
+.event-card {
+  display: flex;
+  gap: 20px;
+  background: #F9FCFE;
+  padding: 25px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+
+.event-icon {
+  font-size: 2.5rem;
+  width: 50px;
+  flex-shrink: 0;
+  text-align: left;
+}
+
+.event-content {
+  flex: 1;
+}
+
+.event-content h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2c5a7a;
+  margin-bottom: 12px;
+}
+
+.event-content p {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #4a6f8a;
+  line-height: 1.5;
+}
+
+.map-btn {
+  background: none;
+  border: 1px solid #B8D9F0;
+  padding: 8px 20px;
+  border-radius: 30px;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #6B9ABF;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.map-btn:hover {
+  background: #B8D9F0;
+  color: white;
+}
+
+/* ПОДАРКИ */
+
+.gifts-content {
+  background: #F0F7FF;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  font-style:lic;
+}
+
+.gifts-content p {
+  margin-bottom: 15px;
+}
+
+/* ДРЕСС-КОД */
+
+.color-palette {
+  text-align: center;
+}
+
+.colors {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.color-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+.color-circle:hover {
+  transform: scale(1.1);
+}
+
+.color-circle:nth-child(1) {
+  background: #F5D76E;
+}
+
+.color-circle:nth-child(2) {
+  background: #F5A9BC;
+}
+
+.color-circle:nth-child(3) {
+  background: #A9D0F5;
+}
+
+.color-circle:nth-child(4) {
+  background: #F5C296;
+}
+
+.color-circle:nth-child(5) {
+  background: #B8E0B8;
+}
+
+/* ПОДТВЕРЖДЕНИЕ */
+
+.confirmation {
+  background: #F0F7FF;
+  text-align: center;
+}
+
+.confirmation-content {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.confirmation-content p {
+  font-size: 1.1rem;
+  color: #4a6f8a;
+  margin-bottom: 25px;
+}
+
+.vk-button {
+  display: inline-block;
+  background: #4a76a8;
+  color: white;
+  padding: 14px 35px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.vk-button:hover {
+  background: #3a5d86;
+  transform: scale(1.02);
+}
+
+.confirmation-note {
+  font-size: 0.75rem;
+  color: #8ba3c7;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #D6E9F8;
+  color: #2c5a7a;
+}
+
+.couple-names {
+  margin-top: 10px;
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+}
+
+/* АДАПТИВ */
+
+max-width: 700px {
+
+  section {
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .polaroid {
+    width: 150px;
+  }
+
+  .polaroid-img {
+    height: 150px;
+  }
+
+  .timer-block {
+    min-width: 70px;
+    padding: 12px;
+  }
+
+  .timer-number {
+    font-size: 1.8rem;
+  }
+
+  .color-circle {
+    width: 55px;
+    height: 55px;
+  }
+
+  .event-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .event-icon {
+    width: 50px;
+    text-align: left;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+  }
+
+  .event-content {
+    width: 100%;
+  }
+
+  .event-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .event-content p {
+    font-size: 0.95rem;
+  }
+
+  .vk-button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+} ita
